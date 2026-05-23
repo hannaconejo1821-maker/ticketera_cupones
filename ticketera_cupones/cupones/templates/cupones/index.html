@@ -1,0 +1,184 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Love Ritual 💜</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'cupones/css/styles.css' %}">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- ELEMENTOS FLOTANTES -->
+    <!-- ========================= -->
+
+    <img src="{% static 'cupones/images/bear.jpg' %}" class="floating bear bear-1">
+    <img src="{% static 'cupones/images/cat.jpg' %}" class="floating cat cat-1">
+
+    <!-- ========================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>
+                Bienvenida a tu
+                <span>Ticketera de Amor 💜</span>
+            </h1>
+
+            <p>
+                Un pequeño rincón mágico donde cada cupón
+                guarda una experiencia especial para ti.
+            </p>
+
+            <button class="hero-btn">
+                Explorar Cupones ✨
+            </button>
+        </div>
+
+        <div class="hero-image-container">
+            <div class="glow"></div>
+
+            <img src="{% static 'cupones/images/us.jpg' %}" class="hero-image">
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONTADORES -->
+    <!-- ========================= -->
+
+    <section class="stats-section">
+
+        <div class="stat-card">
+            <h2 id="days-counter">0</h2>
+            <p>Días juntos 💕</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>+999</h2>
+            <p>Risas compartidas 🌸</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>∞</h2>
+            <p>Momentos por vivir ✨</p>
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CUPONES -->
+    <!-- ========================= -->
+
+    <section class="coupons-section">
+
+        <h2 class="section-title">
+            Cupones Especiales 💌
+        </h2>
+
+        <div class="coupon-grid">
+
+            <!-- CUPON 1 -->
+            <div class="coupon-card">
+
+                <img src="{% static 'cupones/images/movie.jpg' %}" class="coupon-image">
+
+                <h3>
+                    Noche de Películas 🍿
+                </h3>
+
+                <p>
+                    Vale por una noche de películas +
+                    snacks favoritos.
+                </p>
+
+                <button class="redeem-btn">
+                    Canjear Cupón 💜
+                </button>
+
+            </div>
+
+            <!-- CUPON 2 -->
+            <div class="coupon-card">
+
+                <img src="{% static 'cupones/images/relax.jpg' %}" class="coupon-image">
+
+                <h3>
+                    Día Sin Estrés ☁️
+                </h3>
+
+                <p>
+                    Un día completo para consentirte
+                    y relajarte.
+                </p>
+
+                <button class="redeem-btn">
+                    Canjear Cupón 💜
+                </button>
+
+            </div>
+
+            <!-- CUPON 3 -->
+            <div class="coupon-card">
+
+                <img src="{% static 'cupones/images/date.jpg' %}" class="coupon-image">
+
+                <h3>
+                    Cita Sorpresa 🌙
+                </h3>
+
+                <p>
+                    Una salida completamente secreta
+                    organizada por mí.
+                </p>
+
+                <button class="redeem-btn">
+                    Canjear Cupón 💜
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer class="footer">
+
+        <h2>
+            Historial de Deseos ✨
+        </h2>
+
+        <div class="history-card">
+            <p>
+                🍿 Noche de Películas — 14 Feb 2026
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- CORAZONES -->
+    <div id="hearts-container"></div>
+
+    <!-- JS -->
+    <script src="{% static 'cupones/js/script.js' %}"></script>
+
+</body>
+
+</html>
